@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#4f5bd5">
-<title>我能做什么 · 我不能做什么</title>
+<title>绿灯行 · 红灯停</title>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;padding:0;min-height:100%}
@@ -211,7 +211,7 @@ body.wall #netbar{background:#b45309}
 <div id="viewFill" class="hide">
   <div class="hero">
     <div class="kicker">现场共识墙</div>
-    <h1>我能做什么 · 我不能做什么</h1>
+    <h1>绿灯行 · 红灯停</h1>
     <p>各写一句，越具体越好。<br>提交后就能看到大家的答案。</p>
     <div class="badge-row">
       <div class="badge"><b id="totalTop">0</b> 人已提交</div>
@@ -223,13 +223,13 @@ body.wall #netbar{background:#b45309}
     <div id="formView">
       <div class="card">
         <div class="field">
-          <div class="label"><span class="dot g"></span>我能做什么<span class="hint">最拿手的一件事</span></div>
-          <textarea id="can" maxlength="60" placeholder="例：我能独立设计一节跨学科项目课"></textarea>
+          <div class="label"><span class="dot g"></span>绿灯行<span class="hint">能做什么</span></div>
+          <textarea id="can" maxlength="60" placeholder="例：用AI快速梳理单元知识点"></textarea>
           <div class="meta"><span id="canCnt">0</span>/60</div>
         </div>
         <div class="field">
-          <div class="label"><span class="dot o"></span>我不能做什么<span class="hint">目前还做不到的</span></div>
-          <textarea id="cannot" maxlength="60" placeholder="例：我不会做数据可视化和复杂图表"></textarea>
+          <div class="label"><span class="dot o"></span>红灯停<span class="hint">不能做什么</span></div>
+          <textarea id="cannot" maxlength="60" placeholder="例：直接让AI生成完整教案和课件"></textarea>
           <div class="meta"><span id="cannotCnt">0</span>/60</div>
         </div>
         <div class="field">
@@ -274,7 +274,7 @@ body.wall #netbar{background:#b45309}
     <div class="side">
       <div class="brandbox">
         <div class="kicker">LIVE / 现场共识墙</div>
-        <h1>我能做什么<br>我不能做什么</h1>
+        <h1>绿灯行<br>红灯停</h1>
         <div class="sub">扫码写下你的答案，<br>所有人的回答会实时出现在右边。</div>
       </div>
       <div class="qrbox">
@@ -297,11 +297,11 @@ body.wall #netbar{background:#b45309}
     </div>
     <div class="main">
       <div class="col can">
-        <div class="colhead"><div class="ico">✅</div><h2>我能做什么</h2><div class="cnt" id="cntCan">0 条</div></div>
+        <div class="colhead"><div class="ico">✅</div><h2>绿灯行</h2><div class="cnt" id="cntCan">0 条</div></div>
         <div class="list" id="listCan"><div class="empty">等待第一位老师提交…</div></div>
       </div>
       <div class="col cannot">
-        <div class="colhead"><div class="ico">🚧</div><h2>我不能做什么</h2><div class="cnt" id="cntCannot">0 条</div></div>
+        <div class="colhead"><div class="ico">🚧</div><h2>红灯停</h2><div class="cnt" id="cntCannot">0 条</div></div>
         <div class="list" id="listCannot"><div class="empty">等待第一位老师提交…</div></div>
       </div>
     </div>
@@ -326,11 +326,11 @@ body.wall #netbar{background:#b45309}
   </div>
   <div class="mbody">
     <div class="mcol">
-      <div class="mcolhead">✅ 我能做什么<span class="n" id="mCanN"></span></div>
+      <div class="mcolhead">✅ 绿灯行<span class="n" id="mCanN"></span></div>
       <div class="mlist" id="mCan"></div>
     </div>
     <div class="mcol">
-      <div class="mcolhead">🚧 我不能做什么<span class="n" id="mCannotN"></span></div>
+      <div class="mcolhead">🚧 红灯停<span class="n" id="mCannotN"></span></div>
       <div class="mlist" id="mCannot"></div>
     </div>
   </div>
@@ -1462,7 +1462,7 @@ safe-buffer/index.js:
   // ---------------- 导出 ----------------
   function doExport() {
     var arr = listAll().sort(function (a, b) { return (a.ts || 0) - (b.ts || 0); });
-    var lines = ['\ufeff序号,姓名,我能做什么,我不能做什么,提交时间'];
+    var lines = ['\ufeff序号,姓名,绿灯行,红灯停,提交时间'];
     arr.forEach(function (r, i) {
       var t = new Date(r.ts || 0);
       var hh = ('0' + t.getHours()).slice(-2) + ':' + ('0' + t.getMinutes()).slice(-2) + ':' + ('0' + t.getSeconds()).slice(-2);
